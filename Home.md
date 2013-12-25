@@ -1,7 +1,9 @@
 Welcome to the Scriptsbots project - GhengopelALPHA (Julian Hershey's) fork - wiki!
 
 [How to Download](https://github.com/GhengopelALPHA/scriptsbots/wiki/Downloads)
+
 How to Install (WIP)
+
 How to Play (WIP)
 
 This project is the work of Andrej Karpathy, Casey Link, and Julian Hershey. The original program, crafted by Karpathy, simulated the process of natural selection using simple rules and interactions. The program was modularized and added to GitHub by Casey Link.
