@@ -1,6 +1,6 @@
 Welcome to the Scriptbots project - GhengopelALPHA (Julian Hershey's) fork - wiki!
 
-What is Scriptbots?
+**What is Scriptbots?**
 
 ![](https://3e7ddab5-a-62cb3a1a-s-sites.googlegroups.com/site/scriptbotsevo/home/botscreen.PNG?attachauth=ANoY7cqrXaF1w9GeyiCjAc4FQy1D-QLWerLOyT3mdwxUpS041Svu4HlkF508WHjipe5Jwji0j8JNjYjGiov4XxNpDHroKjc6NcGLu7wdq9-C4syz9u-DuSr1QsEuBvLFAnB4xDQPp7Z2XWG8PBdYVqO9NK-p2RuAhQumYPrV8hic9w4AS5FjAZjju5UBnD7DMXTDF1P1TXdSLvOstWODAPZFmh8S_h_3agF-0yV3r1ew7WHEDeyzlso%3D&attredirects=0)
 
@@ -16,8 +16,8 @@ Finally, ignoring the user is the last thing we want to do. With this version yo
 
 As said, Scriptbots is open source, and ideas are welcome! If you know a bit of C++, or even if you're just starting out coding, this is a great project to get involved in! Join us on our [Google Groop](https://sites.google.com/site/scriptbotsevo/home) for discussion with the other developers, ask for or look up general information, or just tell us about your experiences with Scriptbots. We'd love to hear from you!
 
-[Get compiled executable versions](https://github.com/GhengopelALPHA/scriptsbots/wiki/Downloads)
+[**Get compiled executable versions**](https://github.com/GhengopelALPHA/scriptsbots/wiki/Downloads)
 
-How to Install (WIP)
+**How to Install** (WIP)
 
-Using Scriptbots (WIP)
+**Using Scriptbots** (WIP)
