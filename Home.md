@@ -2,7 +2,7 @@ Welcome to the Scriptbots project - GhengopelALPHA (Julian Hershey's) fork - wik
 
 **What is Scriptbots?**
 
-![](https://3e7ddab5-a-62cb3a1a-s-sites.googlegroups.com/site/scriptbotsevo/home/botscreen.PNG?attachauth=ANoY7cqrXaF1w9GeyiCjAc4FQy1D-QLWerLOyT3mdwxUpS041Svu4HlkF508WHjipe5Jwji0j8JNjYjGiov4XxNpDHroKjc6NcGLu7wdq9-C4syz9u-DuSr1QsEuBvLFAnB4xDQPp7Z2XWG8PBdYVqO9NK-p2RuAhQumYPrV8hic9w4AS5FjAZjju5UBnD7DMXTDF1P1TXdSLvOstWODAPZFmh8S_h_3agF-0yV3r1ew7WHEDeyzlso%3D&attredirects=0) (v1.4 pictured)
+![](http://i.imgur.com/9USoBQY.jpg) (v12-25-13 pictured)
 
 Simply, ScriptBots is an open source artificial evolution simulation, written originally by Andrej Karpathy, modularized by Casey Link, and continued by Julian Hershey.
 
@@ -21,3 +21,5 @@ As said, Scriptbots is open source, and ideas are welcome! If you know a bit of 
 **How to Install** (WIP)
 
 [**Using Scriptbots**](https://github.com/GhengopelALPHA/scriptbots/wiki/How-To-Use-Scriptbots)
+
+![](https://3e7ddab5-a-62cb3a1a-s-sites.googlegroups.com/site/scriptbotsevo/home/botscreen.PNG?attachauth=ANoY7cqrXaF1w9GeyiCjAc4FQy1D-QLWerLOyT3mdwxUpS041Svu4HlkF508WHjipe5Jwji0j8JNjYjGiov4XxNpDHroKjc6NcGLu7wdq9-C4syz9u-DuSr1QsEuBvLFAnB4xDQPp7Z2XWG8PBdYVqO9NK-p2RuAhQumYPrV8hic9w4AS5FjAZjju5UBnD7DMXTDF1P1TXdSLvOstWODAPZFmh8S_h_3agF-0yV3r1ew7WHEDeyzlso%3D&attredirects=0) (v1.4 pictured)
