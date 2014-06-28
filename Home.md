@@ -20,4 +20,4 @@ As said, Scriptbots is open source, and ideas are welcome! If you know a bit of 
 
 **How to Install** (WIP)
 
-**Using Scriptbots** (WIP)
+[**Using Scriptbots**](https://github.com/GhengopelALPHA/scriptbots/wiki/How-To-Use-Scriptbots)
