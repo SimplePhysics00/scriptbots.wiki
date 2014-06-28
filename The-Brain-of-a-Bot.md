@@ -39,3 +39,9 @@ Every agent also has 200 (settings.h adjustable) internal variables ranging from
 * Connection Type (type): one of three types: 0, regular OR input; 1, change-sensitive connection (instead retrieves difference between reference box's old output and actual output); 2, sticky, memory synapse (if source box is > 0.5, the rest of this whole box is skipped, effectively freezing the value).
 
 This entire process is run through once every world tick, and is by far the most intensive element of the Scriptbots program. It's necessary, however, as we are attempting to reproduce complex behaviors using these simple yet powerful Brains.
+
+***
+
+![](http://accad.osu.edu/~aprice/courses/694/images/abs.jpg) 
+
+Sample graph of Clock sensors over time
