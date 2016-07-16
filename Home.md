@@ -10,7 +10,7 @@ The basics of the sim are a large physical 2d space (the World) wherein bots can
 
 Each bot also has many physical characteristics which may modify its chances of survival. Mutation rates, temperature preference, lung type, radius, metabolism, stomach type, and spikes all contribute in their own way to ensuring a bot's, or its species, survival. As you might have guessed, the survival of a single bot is not the end-game here. Each bot has the ability to reproduce, copying its variables and brain, with the occasional mutation, to two children. Bots can do this asexually or sexually, depending on several conditions, including species similarity and the "give" output being active.
 
-![](http://i.imgur.com/MdcSyLk.png) (Julian's v1.2-alpha pictured)
+![](http://i.imgur.com/MdcSyLk.png) (Julian's v1.2-alpha pictured, with GUI menu and agent HUD)
 
 Random events and chance are a huge factor in this sim, so don't expect a consistent performance. Some runs you might get a huge population bloom and bust, others you might have a meager, but constant, 70 bots running around. The effects of natural selection are best observed over the long run, so the program has been optimized to try to produce the latter.
 
