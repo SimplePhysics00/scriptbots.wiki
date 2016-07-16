@@ -10,6 +10,8 @@ The basics of the sim are a large physical 2d space (the World) wherein bots can
 
 Each bot also has many physical characteristics which may modify its chances of survival. Mutation rates, temperature preference, lung type, radius, metabolism, stomach type, and spikes all contribute in their own way to ensuring a bot's, or its species, survival. As you might have guessed, the survival of a single bot is not the end-game here. Each bot has the ability to reproduce, copying its variables and brain, with the occasional mutation, to two children. Bots can do this asexually or sexually, depending on several conditions, including species similarity and the "give" output being active.
 
+![](http://i.imgur.com/MdcSyLk.png) (Julian's v1.2-alpha pictured)
+
 Random events and chance are a huge factor in this sim, so don't expect a consistent performance. Some runs you might get a huge population bloom and bust, others you might have a meager, but constant, 70 bots running around. The effects of natural selection are best observed over the long run, so the program has been optimized to try to produce the latter.
 
 Finally, ignoring the user is the last thing we want to do. With this version you have the ability to delete any bot you wish, provide input to selected bots with the spacebar, or take direct control with the WSAD keys. In future versions, insta-healing, manual copy, and food seeding will also be features available to the user, so that you can take part in your own version of artificial selection if you so wish.
