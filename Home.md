@@ -2,11 +2,13 @@ Welcome to the Scriptbots project - GhengopelALPHA (Julian Hershey's) fork - wik
 
 **What is Scriptbots?**
 
-![](http://i.imgur.com/9USoBQY.jpg) (Julian's v12-25-13 pictured)
+![](http://i.imgur.com/5fAu8oE.png) (Julian's v1.2-alpha pictured)
 
 Simply, Scriptbots is an open source artificial evolution simulation, written originally by Andrej Karpathy, and contributed to by Casey Link, Dave Coleman, and Julian Hershey.
 
 The basics of the sim are a large physical 2d space (the World) wherein bots (also known as agents) can interact with the world and each other, and attempt to persist. Each bot has a health bar, in the range (0,2], that allows them to continue operating. Their behaviors are widely varied, and are dictated by the Brain, a single-layered  recursive network of Boxes. These boxes forward information (in the form of floating decimal values) from the senses via inputs, thru various biased, weighted, damped, and frozen connections, to the outputs, which directly control the movement and activity of the bots.
+
+![](http://i.imgur.com/9USoBQY.jpg) (Julian's v12-25-13 pictured)
 
 Each bot also has many physical characteristics which may modify its chances of survival. Mutation rates, temperature preference, lung type, radius, metabolism, stomach type, and spikes all contribute in their own way to ensuring a bot's - or more broadly, its species' - survival. As you might have guessed, the survival of a single bot is not the end-game here. Each bot has the ability to reproduce, copying its variables and brain, with the occasional mutation, to two children. Bots can do this asexually or sexually, depending on several conditions, including species similarity and a "projection" output being active on one of the parents.
 
