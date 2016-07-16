@@ -1,6 +1,6 @@
 The core of this sim is the behavior of the bots and how these behaviors interact and potentially evolve. The mastermind behind each bots actions is the Brain, a set of inputs, a set of outputs, and a set of Boxes, which all work together in the MLPBrain system. The details of these parts follow.
 
-<iframe width="425" height="355" src="https://www.youtube.com/embed/RjweUYtpNq4" frameborder="0" allowfullscreen></iframe>
+![](https://youtu.be/RjweUYtpNq4)
 
 Every bot has 23 inputs, 12 outputs, and 200 boxes, each with 5 connections to other boxes
 
