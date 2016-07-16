@@ -16,7 +16,7 @@ NOTE: Closing any one of these windows will close Scriptbots!
 * [f]: Follow selected agent. The bot which is currently selected will always be centered in the main window.
 * [delete]: Delete the selected bot.
 * [/]: Heal the selected bot.
-* [|]: Force selected bot to assexually reproduce. Effectively [shift]+[\]
+* [|]: Force selected bot to assexually reproduce. Effectively [shift]+[\\]
 * [spacebar]: Activate player input in selected bot. A dedicated brain input will become 1 when the spacebar is hit or held.
 * [w]: Activates manual drive mode if not active already. Once in manual drive mode, will increase speed on both left and right wheels and try to go straighter.
 * [s]: Activates manual drive mode if not active already. Once in manual drive mode, will decrease speed on both left and right wheels.
