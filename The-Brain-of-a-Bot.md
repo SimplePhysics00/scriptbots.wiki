@@ -19,7 +19,7 @@ Every agent has input sensors that range from [0,1] and are fed directly to the 
 * Player sensor, activated by pressing spacebar while agent is selected.
 * Cell smell sensors, fruit, meat, hazard, and water. Counts the amount of respective quantity in a range of cells around the agent, and reports the ratio of the current to the maximum possible.
 
-![](http://i.imgur.com/5fAu8oE.png)
+![](http://i.imgur.com/5fAu8oE.png) (Excellent display of mid-tone-emitting bots (green waves) and high-pitched bots (blue waves)
 
 **OUTPUT DETAILS**
 
