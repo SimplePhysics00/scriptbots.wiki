@@ -37,7 +37,9 @@ Every agent has actuators ranging from [0,1] that are taken directly from the la
 * Stimulant, improves brain weights based on degree of equality
 * Clock 3 frequency, sets the frequency for the third input clock.
 
-![](http://i.imgur.com/70J21LC.png) (Sample of a clock's output over time, the abs(sin(x)) function)
+![](http://i.imgur.com/70J21LC.png)
+
+(Sample of a clock's output over time, the abs(sin(x)) function)
 
 **BRAIN DETAILS**
 
